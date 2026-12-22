@@ -1,13 +1,34 @@
+# Credenciais e variáveis de ambiente
+.env
+.env.local
+
+# Ambiente virtual Python
 .venv/
+venv/
+env/
 __pycache__/
 *.pyc
-*.pyo
-.env
-data/raw/*.csv
-data/processed/*.csv
-postgres_data/
-Thumbs.db
-.DS_Store
+
+# Dados brutos (CSVs gerados)
+data/raw/
+data/processed/
+
+# Logs e cache
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# IDEs
 .vscode/
 .idea/
-*.log
+*.swp
+
+# Sistema
+Thumbs.db
+.DS_Store
+
+# Docker volumes (opcional)
+postgres_data/
+
+# Screenshots temporários
+docs/screenshots/
